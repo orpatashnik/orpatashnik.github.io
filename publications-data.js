@@ -492,6 +492,37 @@ const publications = [
 ];
 const preprints = [
   {
+    "title": "One Take, Many Cameras: Audio-Grounded Shot Synthesis for Dialogue Re-Cinematography",
+    "authors": "Anthony Chen, Naomi Ken Korem, Matan Ben-Yosef, Tavi Halperin, Urska Jelercic, Ofir Bibi, Daniel Cohen-Or, Or Patashnik, Maneesh Agrawala",
+    "authorsHtml": "<a href=\"https://atchen.com\" target=\"_blank\" rel=\"noopener\">Anthony Chen</a>, <a href=\"https://github.com/Naomi-Ken-Korem\" target=\"_blank\" rel=\"noopener\">Naomi Ken Korem</a>, <a href=\"https://github.com/matanby\" target=\"_blank\" rel=\"noopener\">Matan Ben-Yosef</a>, <a href=\"https://tavihalperin.me/\" target=\"_blank\" rel=\"noopener\">Tavi Halperin</a>, <a href=\"http://www-f1.ijs.si/~urska/\" target=\"_blank\" rel=\"noopener\">Urska Jelercic</a>, <a href=\"https://github.com/ofirbb\" target=\"_blank\" rel=\"noopener\">Ofir Bibi</a>, <a href=\"https://danielcohenor.com/\" target=\"_blank\" rel=\"noopener\">Daniel Cohen-Or</a>, Or Patashnik, <a href=\"https://graphics.stanford.edu/~maneesh/\" target=\"_blank\" rel=\"noopener\">Maneesh Agrawala</a>",
+    "venue": "arXiv, 2026",
+    "image": "recinematography.jpg",
+    "paper": "https://arxiv.org/abs/2611.33147",
+    "page": "https://recinematography.github.io/",
+    "kind": "preprint"
+  },
+  {
+    "title": "BriConstrain: Geometrically Constrained Decoding for Autoregressive Brick Assembly Generation",
+    "authors": "Nadav Magar, Amir Hertz, Ariel Shamir, Or Patashnik",
+    "authorsHtml": "Nadav Magar, <a href=\"https://amirhertz.github.io/\" target=\"_blank\" rel=\"noopener\">Amir Hertz</a>, <a href=\"https://faculty.runi.ac.il/arik/\" target=\"_blank\" rel=\"noopener\">Ariel Shamir</a>, Or Patashnik",
+    "venue": "arXiv, 2026",
+    "image": "briconstrain.jpg",
+    "video": "briconstrain.mp4",
+    "paper": "https://arxiv.org/abs/2611.33135",
+    "page": "https://nadmag.github.io/BriConstrain/",
+    "kind": "preprint"
+  },
+  {
+    "title": "Distortion-Free Semantic Watermarks for Black-Box Generative Models",
+    "authors": "Aviv Yossef, Or Patashnik, Or Zamir",
+    "authorsHtml": "<a href=\"https://www.linkedin.com/in/aviv-yossef/\" target=\"_blank\" rel=\"noopener\">Aviv Yossef</a>, Or Patashnik, <a href=\"https://zamir.prof/\" target=\"_blank\" rel=\"noopener\">Or Zamir</a>",
+    "venue": "arXiv, 2026",
+    "image": "semantic-watermarks.jpg",
+    "paper": "https://arxiv.org/abs/2611.23208",
+    "page": "https://avivyossef.github.io/distortion-free-semantic-watermark/",
+    "kind": "preprint"
+  },
+  {
     "title": "Stuck on Shuffle: On Attribute-Object Binding in Vision-Language Models",
     "authors": "Netanel Y. Tamir, Michael Green, Issar Tzachor, Or Shimshi, Dvir Samuel, Or Patashnik, Rami Ben-Ari",
     "authorsHtml": "<a href=\"https://netanel-tamir.github.io/\" target=\"_blank\" rel=\"noopener\">Netanel Y. Tamir</a>, <a href=\"https://www.linkedin.com/in/michael-green-0631b051/\" target=\"_blank\" rel=\"noopener\">Michael Green</a>, <a href=\"https://www.linkedin.com/in/issar-tzachor/\" target=\"_blank\" rel=\"noopener\">Issar Tzachor</a>, <a href=\"https://www.linkedin.com/in/or-shimshi-6a9a34/\" target=\"_blank\" rel=\"noopener\">Or Shimshi</a>, <a href=\"https://dvirsamuel.github.io/\" target=\"_blank\" rel=\"noopener\">Dvir Samuel</a>, Or Patashnik, <a href=\"https://www.benarirami.com/\" target=\"_blank\" rel=\"noopener\">Rami Ben-Ari</a>",
