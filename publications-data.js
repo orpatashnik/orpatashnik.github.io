@@ -497,6 +497,7 @@ const preprints = [
     "authorsHtml": "<a href=\"https://atchen.com\" target=\"_blank\" rel=\"noopener\">Anthony Chen</a>, <a href=\"https://github.com/Naomi-Ken-Korem\" target=\"_blank\" rel=\"noopener\">Naomi Ken Korem</a>, <a href=\"https://github.com/matanby\" target=\"_blank\" rel=\"noopener\">Matan Ben-Yosef</a>, <a href=\"https://tavihalperin.me/\" target=\"_blank\" rel=\"noopener\">Tavi Halperin</a>, <a href=\"http://www-f1.ijs.si/~urska/\" target=\"_blank\" rel=\"noopener\">Urska Jelercic</a>, <a href=\"https://github.com/ofirbb\" target=\"_blank\" rel=\"noopener\">Ofir Bibi</a>, <a href=\"https://danielcohenor.com/\" target=\"_blank\" rel=\"noopener\">Daniel Cohen-Or</a>, Or Patashnik, <a href=\"https://graphics.stanford.edu/~maneesh/\" target=\"_blank\" rel=\"noopener\">Maneesh Agrawala</a>",
     "venue": "arXiv, 2026",
     "image": "recinematography.jpg",
+    "video": "recinematography.mp4",
     "paper": "https://arxiv.org/abs/2611.33147",
     "page": "https://recinematography.github.io/",
     "kind": "preprint"
