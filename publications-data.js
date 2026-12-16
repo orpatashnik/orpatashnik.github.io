@@ -492,6 +492,36 @@ const publications = [
 ];
 const preprints = [
   {
+    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+    "authors": "Maya Vishnevsky, Shelly Golan, Guy Ohayon, Daniel Cohen-Or, Or Patashnik",
+    "authorsHtml": "Maya Vishnevsky, <a href=\"https://shelley-golan.github.io/\" target=\"_blank\" rel=\"noopener\">Shelly Golan</a>, <a href=\"https://www.guyohayon.com/\" target=\"_blank\" rel=\"noopener\">Guy Ohayon</a>, <a href=\"https://danielcohenor.com/\" target=\"_blank\" rel=\"noopener\">Daniel Cohen-Or</a>, Or Patashnik",
+    "venue": "arXiv, 2026",
+    "image": "self-reinforcing-creativity-cropped.jpg",
+    "paper": "https://arxiv.org/abs/2612.06302",
+    "page": "https://mayavishnevsky.github.io/reinforcing-creativity/",
+    "kind": "preprint"
+  },
+  {
+    "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+    "authors": "Guy Levy, Dana Cohen-Bar, Dor Verbin, Or Patashnik, Daniel Cohen-Or",
+    "authorsHtml": "Guy Levy, <a href=\"https://danacohen95.github.io/\" target=\"_blank\" rel=\"noopener\">Dana Cohen-Bar</a>, <a href=\"https://dorverbin.github.io/\" target=\"_blank\" rel=\"noopener\">Dor Verbin</a>, Or Patashnik, <a href=\"https://danielcohenor.com/\" target=\"_blank\" rel=\"noopener\">Daniel Cohen-Or</a>",
+    "venue": "arXiv, 2026",
+    "image": "flowsplat.jpg",
+    "paper": "https://arxiv.org/abs/2611.41893",
+    "page": "",
+    "kind": "preprint"
+  },
+  {
+    "title": "Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control",
+    "authors": "Qingcheng Zhao, Karran Pandey, Or Patashnik, Karan Singh",
+    "authorsHtml": "<a href=\"https://www.cs.toronto.edu/~zhaoqi/\" target=\"_blank\" rel=\"noopener\">Qingcheng Zhao</a>, <a href=\"https://karranpandey.github.io/\" target=\"_blank\" rel=\"noopener\">Karran Pandey</a>, Or Patashnik, <a href=\"https://www.dgp.toronto.edu/~karan/\" target=\"_blank\" rel=\"noopener\">Karan Singh</a>",
+    "venue": "arXiv, 2026",
+    "image": "wizmos.jpg",
+    "paper": "https://arxiv.org/abs/2611.35512",
+    "page": "https://www.cs.toronto.edu/~zhaoqi/wizmos/",
+    "kind": "preprint"
+  },
+  {
     "title": "One Take, Many Cameras: Audio-Grounded Shot Synthesis for Dialogue Re-Cinematography",
     "authors": "Anthony Chen, Naomi Ken Korem, Matan Ben-Yosef, Tavi Halperin, Urska Jelercic, Ofir Bibi, Daniel Cohen-Or, Or Patashnik, Maneesh Agrawala",
     "authorsHtml": "<a href=\"https://atchen.com\" target=\"_blank\" rel=\"noopener\">Anthony Chen</a>, <a href=\"https://github.com/Naomi-Ken-Korem\" target=\"_blank\" rel=\"noopener\">Naomi Ken Korem</a>, <a href=\"https://github.com/matanby\" target=\"_blank\" rel=\"noopener\">Matan Ben-Yosef</a>, <a href=\"https://tavihalperin.me/\" target=\"_blank\" rel=\"noopener\">Tavi Halperin</a>, <a href=\"http://www-f1.ijs.si/~urska/\" target=\"_blank\" rel=\"noopener\">Urska Jelercic</a>, <a href=\"https://github.com/ofirbb\" target=\"_blank\" rel=\"noopener\">Ofir Bibi</a>, <a href=\"https://danielcohenor.com/\" target=\"_blank\" rel=\"noopener\">Daniel Cohen-Or</a>, Or Patashnik, <a href=\"https://graphics.stanford.edu/~maneesh/\" target=\"_blank\" rel=\"noopener\">Maneesh Agrawala</a>",
